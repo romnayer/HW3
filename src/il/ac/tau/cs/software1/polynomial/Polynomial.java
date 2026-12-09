@@ -97,7 +97,7 @@ public class Polynomial {
 			}
 			return new Polynomial(newcoefficients);
 		}
-		else:
+		else{
 			double [] newcoefficients = new double[this.coefficients.length];
 			for (int i =0; i < polynomial.coefficients.length; i++) {
 				newcoefficients[i] = polynomial.coefficients[i] + this.coefficients[i];
@@ -107,7 +107,8 @@ public class Polynomial {
 
 			}
 			return new Polynomial(newcoefficients);
-	}
+		}
+	}	
 
 	/*
 	 * Multiplies this polynomial by the number a, and returns the result as a new polynomial.
