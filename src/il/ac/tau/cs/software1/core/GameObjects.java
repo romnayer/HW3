@@ -11,7 +11,7 @@ public class GameObjects {
 	// Returns a new list with all the objects of the given list that are instances of the
 	// given type, in the same order. If there are no such objects, the new list is empty.
 	public static <T extends GameObject> List<T> findAll(List<? extends GameObject> objects, Class<T> type) {
-		List<T> result = new ArrayList<>();
+		List<T> result = new java.util.ArrayList<>();
 		for (GameObject obj : objects) {
 			if (type.isInstance(obj)) {
 				result.add(type.cast(obj));
