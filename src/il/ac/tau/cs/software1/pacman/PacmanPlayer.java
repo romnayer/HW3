@@ -64,7 +64,7 @@ public class PacmanPlayer extends PacmanGameObject {
 	// TODO (Question 12): remove this method
 	
 
-	}
+	
 
 	public void addScore(int bonus) {
 		score += bonus;
